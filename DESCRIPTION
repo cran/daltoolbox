@@ -1,6 +1,6 @@
 Package: daltoolbox
 Title: Leveraging Experiment Lines to Data Analytics
-Version: 1.4.707
+Version: 1.4.747
 Authors@R: 
   c(    person(given = "Eduardo", family = "Ogasawara", role = c("aut", "ths", "cre"), 
                email = "eogasawara@ieee.org", comment = c(ORCID = "0000-0002-0466-0626")),
@@ -17,7 +17,7 @@ Authors@R:
         person(given = "Rafaelli", family = "Coutinho", role = c("ctb"), email = "rafaelli.coutinho@cefet-rj.br"),
         person(given = "Rebecca", family = "Salles", role = "aut", email = "rebecca.salles@eic.cefet-rj.br"),
         person(given = "Vinicius", family = "Saidy", role = "aut", email = "vinicius.saidy@aluno.cefet-rj.br"),
-        person(given = "CEFET/RJ", role = "cph")        
+        person(given = "UFCIRJ", role = "cph")        
    )
 Description: The natural increase in the complexity of current research experiments and data demands better tools to enhance productivity in Data Analytics. The package is a framework designed to address the modern challenges in data analytics workflows. The package is inspired by Experiment Line concepts. It aims to provide seamless support for users in developing their data mining workflows by offering a uniform data model and method API. It enables the integration of various data mining activities, including data preprocessing, classification, regression, clustering, and time series prediction. It also offers options for hyper-parameter tuning and supports integration with existing libraries and languages. Overall, the package provides researchers with a comprehensive set of functionalities for data science, promoting ease of use, extensibility, and integration with various tools and libraries. Information on Experiment Line is based on Ogasawara et al. (2009) <doi:10.1007/978-3-642-02279-1_20>.
 License: MIT + file LICENSE
@@ -29,9 +29,9 @@ Depends: R (>= 4.1.0)
 Imports: methods, FNN, arules, class, dbscan, dplyr, e1071, ggplot2,
         mclust, nnet, randomForest, reshape, tree
 Suggests: adabag, glmnet, ipred, xgboost, rpart, MASS
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-11-23 01:56:03 UTC; gpca
+Packaged: 2026-12-07 03:44:42 UTC; gpca
 Author: Eduardo Ogasawara [aut, ths, cre] (ORCID:
     <https://orcid.org/0000-0002-0466-0626>),
   Ana Carolina Sa [aut],
@@ -47,7 +47,7 @@ Author: Eduardo Ogasawara [aut, ths, cre] (ORCID:
   Rafaelli Coutinho [ctb],
   Rebecca Salles [aut],
   Vinicius Saidy [aut],
-  CEFET/RJ [cph]
+  UFCIRJ [cph]
 Maintainer: Eduardo Ogasawara <eogasawara@ieee.org>
 Repository: CRAN
-Date/Publication: 2026-11-23 05:10:15 UTC
+Date/Publication: 2026-12-07 05:10:02 UTC
