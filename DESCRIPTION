@@ -1,6 +1,6 @@
 Package: daltoolbox
 Title: Leveraging Experiment Lines to Data Analytics
-Version: 1.4.747
+Version: 1.5.757
 Authors@R: 
   c(    person(given = "Eduardo", family = "Ogasawara", role = c("aut", "ths", "cre"), 
                email = "eogasawara@ieee.org", comment = c(ORCID = "0000-0002-0466-0626")),
@@ -26,12 +26,12 @@ URL: https://cefet-rj-dal.github.io/daltoolbox/,
 BugReports: https://github.com/cefet-rj-dal/daltoolbox/issues
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
-Imports: methods, FNN, arules, class, dbscan, dplyr, e1071, ggplot2,
-        mclust, nnet, randomForest, reshape, tree
+Imports: methods, FNN, arules, class, dbscan (>= 1.3.0), dplyr, e1071,
+        ggplot2, mclust, nnet, randomForest, reshape, tree
 Suggests: adabag, glmnet, ipred, xgboost, rpart, MASS
 Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-12-07 03:44:42 UTC; gpca
+Packaged: 2026-12-16 23:04:19 UTC; gpca
 Author: Eduardo Ogasawara [aut, ths, cre] (ORCID:
     <https://orcid.org/0000-0002-0466-0626>),
   Ana Carolina Sa [aut],
@@ -50,4 +50,4 @@ Author: Eduardo Ogasawara [aut, ths, cre] (ORCID:
   UFCIRJ [cph]
 Maintainer: Eduardo Ogasawara <eogasawara@ieee.org>
 Repository: CRAN
-Date/Publication: 2026-12-07 05:10:02 UTC
+Date/Publication: 2026-12-17 00:20:02 UTC

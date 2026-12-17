@@ -1,6 +1,7 @@
-96f5b70368dd5327f7ca1ec648320a6f *DESCRIPTION
+91c0d34deba2e1028588e487b65d91cd *DESCRIPTION
 9c8add422ce18907bdd71f2fcb273da3 *LICENSE
-db02e1466f30658264aeeef3fb87b437 *NAMESPACE
+5d29f55d51bb58b953d5a56b2ce64d48 *NAMESPACE
+f9b0fd5583e570c6e12b10f75818d005 *NEWS.md
 f73151f338053cf3d149425ca12fb47e *R/autoenc_base_e.R
 be54b352c532b38aeb67835013bf2bef *R/autoenc_base_ed.R
 048765cbb70b9c861ea781aff4ab9a61 *R/cla_bagging.R
@@ -24,7 +25,9 @@ ad6ae69af028e8d2d1ae532d8cc5885f *R/cla_tune.R
 42f1ff3af9121bad1ad69240334f9db3 *R/clu_dbscan.R
 1cd15c0bcc06fbbf2b406407f85a35fc *R/clu_gmm.R
 bfb962828086cd44354db427c4c0aa89 *R/clu_hclust.R
+9cc27c3c275ce2fd93a620b1758680d8 *R/clu_hdbscan.R
 b6a8c771dd43ab53a5c15b2575257015 *R/clu_kmeans.R
+9cdfec8fc4ee240b5497e097478c9cce *R/clu_optics.R
 5b4c6c618ca518a9d16da285c0b50862 *R/clu_pam.R
 58d047a1394f5d6e1e67e46a8adba1bf *R/clu_tune.R
 f04a4fac6d6772d6f54bc6d5fc8c2f47 *R/clu_utils.R
@@ -79,6 +82,7 @@ c4dca890d663504e97b0b4e94b2a8250 *R/trans_feature_selection_stepwise.R
 c443cc2271429804c74b6f81dabae9cd *R/trans_fit_curvature_max.R
 9547103c3f40024523271ce76028b058 *R/trans_fit_curvature_min.R
 ad1313d34e5e5e2431509f11246c69a9 *R/trans_hierarchy_cut.R
+f616b38d4a44245002b2640ea4df3a3a *R/trans_imputation_indicator.R
 20ed9c560b274eda84ab08bcbfd84bcb *R/trans_imputation_predictive.R
 ae5d7ea3d6a66597489b6955712e978e *R/trans_imputation_simple.R
 ef00c9fa9f77027224788359cd92420c *R/trans_imputation_tree.R
@@ -142,7 +146,9 @@ cfa98b133b6b1e813fb1b28bc4974c89 *man/cluster_cmeans.Rd
 005d93579732a9fb6815c324be614740 *man/cluster_dbscan.Rd
 599220cb34de1cf2abab02936553abb0 *man/cluster_gmm.Rd
 e754d89070cac39e4725c4b6125b1fd8 *man/cluster_hclust.Rd
+79ada3afd9dfb0d441d12ad5eaf0d093 *man/cluster_hdbscan.Rd
 5201772c5a002f5fcb681f8cac273d80 *man/cluster_kmeans.Rd
+4e83cbcaf7851eeaa6ed5bca0f27cb49 *man/cluster_optics.Rd
 35e1bc9aee299d6bec3e158f13d1996a *man/cluster_pam.Rd
 6c19266daf4cfb3e2fd95194120873a8 *man/clusterer.Rd
 30c5be5d19a62e04d7e085ba7b710a77 *man/cluutils.Rd
@@ -168,6 +174,7 @@ abace8c830369d4af8285be75d23a05a *man/fit.cluster_dbscan.Rd
 9dafe5f765d9e8362338c316b12ab8fd *man/fit_curvature_max.Rd
 809c11b6b078c50407b4285437f3babf *man/fit_curvature_min.Rd
 4c7638a24797bd845c0a8cc82ad4afcb *man/hierarchy_cut.Rd
+600e9b084f38861a6f5cc2a7ad697987 *man/imputation_indicator.Rd
 3b30b91ab34ac0acfd57186bd219e8f2 *man/imputation_predictive.Rd
 27b70ddb3418ed3ff224f0fbfc1efe2c *man/imputation_simple.Rd
 d0d4bbe2c892dd9f2f5ad37802eec592 *man/imputation_tree.Rd
